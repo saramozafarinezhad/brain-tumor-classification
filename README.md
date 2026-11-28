@@ -57,6 +57,10 @@ Proposed (MobileNet + ELU)	97.67%	97.6%	97%	97.66%
 AlexNet	96.8%	97.6%	96.66%	96.66%
 SqueezeNet	96.91%	97.66%	97%	96.36%
 
+![Training accuracy over 30 epochs](results/accuracy_curve.png)
+
+![Confusion matrix](results/confusion_matrix.png)
+
 The proposed model outperforms both baselines on accuracy and F1 while using substantially fewer parameters.
 
 Repository structure
